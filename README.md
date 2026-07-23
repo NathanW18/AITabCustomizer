@@ -1,22 +1,24 @@
 # 🧠 Gemini AI Tab Organizer
 
-An intelligent browser extension that categorizes, clusters, and declutters active browser tabs using Google's Gemini API based on contextual similarity.
+A zero-configuration, privacy-first browser extension that categorizes, clusters, and declutters active browser tabs using on-device AI based on contextual similarity.
 
 ## ✨ Features
-* **Contextual Tab Clustering:** Uses Gemini API to evaluate active open tabs and automatically group them by topic or project.
-* **One-Click Cleanup:** Reorganizes disorganized browser windows into clean, labeled Chrome tab groups instantly.
-* **Low System Overhead:** Executes classification asynchronously to maintain smooth workspace navigation.
-* **Privacy-Focused:** Processes tab metadata on-demand without persistent tracking or background data logging.
+* **Zero-Setup AI Clustering:** Automatically analyzes open tabs and groups them into clean Chrome tab groups instantly—no API keys or accounts required.
+* **On-Device & Privacy-First:** Powered by client-side intelligence (Gemini Nano / local clustering); your browsing history and URLs never leave your machine.
+* **One-Click Workspace Cleanup:** Reorganizes messy windows into clear, labeled, and color-coded tab groups with zero manual dragging.
+* **Low Overhead:** Operates asynchronously with minimal CPU/RAM usage to ensure smooth browser performance.
 
 ## 🛠️ Tech Stack
-* **AI Integration:** Google Gemini REST API
+* **Architecture:** Chrome Built-in AI (Prompt API) / On-Device ML Logic
 * **Extension APIs:** `chrome.tabs`, `chrome.tabGroups`, `chrome.storage`
-* **Frontend:** JavaScript (ES6+), HTML5, CSS3
+* **Frontend:** Vanilla JavaScript (ES6+), HTML5, CSS3
 * **Runtime:** Web Extensions API (Manifest V3)
 
 ## 🚀 Getting Started
 1. Clone this repository to your local machine.
-2. Open Chrome and navigate to `chrome://extensions/` with **Developer Mode** enabled.
-3. Click **Load Unpacked** and select the project directory.
-4. Click the extension icon and enter your **Gemini API Key** under Settings.
-5. Open the extension as usual on Chrome.
+2. Open Chrome and navigate to `chrome://extensions/`.
+3. Enable **Developer Mode** using the toggle in the top-right corner.
+4. Click **Load Unpacked** and select the extension root directory.
+5. Click the extension icon in your toolbar to instantly cluster your open tabs!
+
+Ensure that Gemini Nano is locally enabled on the browser in Chrome developer settings.
